@@ -1,7 +1,7 @@
-Welcome to the optionmatrix wiki!
+Welcome to the OptionMatrix wiki!
 
 General Website:
-http://opensourcefinancialmodels.com/
+http://anthonybradford.com/om/
 
-Windows Executable:
-http://opensourcefinancialmodels.com/Downloading-and-Installation.html
+Downloads include Windows executables:
+http://anthonybradford.com/om/Downloading-and-Installation.html
