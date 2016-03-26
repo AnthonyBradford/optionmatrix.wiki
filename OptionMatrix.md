@@ -1,10 +1,10 @@
 Welcome to the OptionMatrix wiki!
 
 General Website:
-http://anthonybradford.com/om/
+https://anthonybradford.github.io/optionmatrix
 
-Downloads including Windows and OS X executables:
-http://sourceforge.net/projects/optionmatrix/?source=directory
+Downloads including Windows and OS X executables
+http://sourceforge.net/projects/optionmatrix
 
 Documentation
-http://sourceforge.net/projects/optionmatrix/?source=directory
+http://sourceforge.net/projects/optionmatrix
